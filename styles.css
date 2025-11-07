@@ -1,0 +1,37 @@
+body {
+  font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  background: linear-gradient(135deg, #7f53ac, #647dee);
+  min-height: 100vh;
+  margin: 0;
+  color: #fff;
+}
+.site-header {
+  background: rgba(58,19,84,0.77);
+  padding: 1rem 2rem;
+  border-bottom: 2px solid #647dee;
+  text-align: center;
+}
+.gradient-title {
+  font-size: 2.4em;
+  background: linear-gradient(90deg, #7f53ac, #647dee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 600;
+}
+.login-panel {
+  max-width: 350px;
+  margin: 3rem auto;
+  background: rgba(34,28,47,0.93);
+  padding: 2rem;
+  border-radius: 18px;
+  box-shadow: 0px 4px 18px rgba(86,109,255,0.21);
+}
+.admin-panel, .purchase-item, .payment-method {
+  background: rgba(34,28,47,0.89);
+  margin: 1.2rem 0;
+  padding: 1.3rem;
+  border-radius: 14px;
+}
+button, input[type="file"] {
+  margin-top: 1rem;
+}
